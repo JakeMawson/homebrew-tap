@@ -1,6 +1,6 @@
 cask "storagesimpl" do
-  version "1.0.0"
-  sha256 "e1eed47c37b1476839a70c19de1b91a7cd793ece45300c8d2b077c9c2d5eb535"
+  version "1.1.0"
+  sha256 "d75eccd4e28d3e0b1db8d230f41592953dc7aa198617c9299e16de02abca29da"
 
   url "https://github.com/JakeMawson/StorageSimpl/releases/download/v#{version}/StorageSimpl-#{version}.zip"
   name "StorageSimpl"
