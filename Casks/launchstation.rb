@@ -1,6 +1,6 @@
 cask "launchstation" do
-  version "1.3.22"
-  sha256 "e01b8848b7d2c269c9fc8b697a24d3743cefe82cbd7a5bf7f568a616a5e5d89a"
+  version "1.3.23"
+  sha256 "f3eb92cdae5479bdf3fddd1d4e14e0ff642f0e4abe59b97b3a1ed8cb6eefb247"
 
   url "https://github.com/JakeMawson/launchstation/releases/download/v#{version}/Launch-Station-#{version}.zip"
   name "Launch Station"
@@ -18,6 +18,7 @@ cask "launchstation" do
   binary "#{appdir}/Launch Station.app/Contents/Resources/bin/launch"
 
   postflight_steps do
+    mkdir_p "Library/LaunchAgents", base: :home
     run "/bin/zsh",
         args:           ["{{appdir}}/Launch Station.app/Contents/Resources/bin/configure-launch-station", "--install",
                          "{{appdir}}/Launch Station.app"],
