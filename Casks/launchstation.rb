@@ -1,6 +1,6 @@
 cask "launchstation" do
-  version "1.3.23"
-  sha256 "f3eb92cdae5479bdf3fddd1d4e14e0ff642f0e4abe59b97b3a1ed8cb6eefb247"
+  version "1.3.24"
+  sha256 "4e9c0d273dfe3b9bdcb03f9deea558ccdc88017e1eb9ba1d8c8d44e80e5d4861"
 
   url "https://github.com/JakeMawson/launchstation/releases/download/v#{version}/Launch-Station-#{version}.zip"
   name "Launch Station"
